@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://diucovermaker.github.io/sitemap.xml

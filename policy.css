@@ -1,0 +1,21 @@
+.policy-shell{max-width:1120px;margin:auto;padding:28px 24px 48px}
+.policy-hero{border-radius:24px;background:linear-gradient(90deg,#082b46f5,#0c3c5cbb 60%,#164d6855),url(campus.webp) center 55%/cover;color:white;padding:40px;box-shadow:var(--shadow)}
+.policy-hero h1{font-size:clamp(30px,4vw,47px);line-height:1.12;letter-spacing:-1.7px;margin:14px 0}
+.policy-hero p{max-width:560px;color:#e3eff7;margin:0}
+.policy-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;margin-top:24px;align-items:start}
+.policy-toc{position:sticky;top:18px;padding:20px}
+.policy-toc h2{font-size:16px;margin:0 0 14px}
+.policy-toc a{display:block;padding:10px;border-radius:9px;color:var(--muted);font-size:13px}
+.policy-toc a:hover{background:var(--soft);color:var(--blue)}
+.policy-content{padding:30px;min-width:0}
+.policy-content section{padding:23px 0;border-bottom:1px solid var(--line);scroll-margin-top:20px}
+.policy-content section:last-child{border:0}
+.policy-content h2{display:flex;align-items:center;gap:10px;font-size:20px}
+.policy-content p{color:var(--muted);line-height:1.8;margin:12px 0 0}
+.policy-content .notice{background:var(--soft);border-radius:13px;padding:18px;color:var(--text);border:1px solid var(--line)}
+.policy-content a{color:var(--blue);text-decoration:underline}
+.policy-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 17px}
+.policy-nav a{padding:9px 13px;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--muted);font-weight:700;font-size:12px}
+.policy-nav a[aria-current=page]{background:var(--soft);color:var(--blue);border-color:var(--blue)}
+@media(max-width:720px){.policy-shell{padding:16px 12px 30px}.policy-hero{padding:25px}.policy-layout{grid-template-columns:1fr;gap:14px}.policy-toc{position:static}.policy-content{padding:20px}.policy-content h2{font-size:18px}.policy-toc a{padding:7px}.policy-toc{padding:16px}}
+.policy-nav a{display:inline-flex}
